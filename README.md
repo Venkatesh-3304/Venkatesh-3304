@@ -24,7 +24,6 @@
 - 🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
 - 🎖️ Microsoft Certified Fabric Analytics Engineer Associate (DP-600).
 - 📜 Data Analytics Certified by AccioJob.
-- 🏆 India AI Open Round 2 Qualifier — Data Analyst (Gen AI).
 - 🥇 Smart India Hackathon National Finalist.
 - 📊 Hands-on experience in SQL, Python, Power BI and Excel.
 - 💡 Interested in business intelligence, profitability analysis and customer analytics.
@@ -153,7 +152,6 @@ A customer intelligence solution designed to identify high-value customers, reve
 |-------|----------------------------|--------------|
 | 🎖️ | Microsoft Certified: Fabric Analytics Engineer Associate (DP-600) | Microsoft |
 | 🎓 | Data Analytics Certificate | AccioJob |
-| 🏆 | Data Analyst (Gen AI) — Round 2 Qualifier | India AI Open |
 | 🥇 | National Finalist | Smart India Hackathon |
 | 📊 | Data Analytics Job Simulation | Deloitte Australia |
 | 🤖 | GenAI Powered Data Analytics Simulation | Tata Group |
