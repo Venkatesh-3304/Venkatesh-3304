@@ -13,7 +13,7 @@
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-venkatesh--ravva-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/venkatesh-ravva)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-venkatesh--ravva-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/venkatesh-ravva)
+[![GitHub](https://img.shields.io/badge/GitHub-venkatesh-3304-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/venkatesh-ravva)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-r.venkatesh.3304%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:r.venkatesh.3304@gmail.com)
 
