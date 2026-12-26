@@ -13,7 +13,7 @@
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-venkatesh--ravva-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/venkatesh-ravva)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-venkatesh-3304-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/venkatesh-ravva)
+[![GitHub](https://img.shields.io/badge/GitHub-Venkatesh--3304-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Venkatesh-3304)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-r.venkatesh.3304%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:r.venkatesh.3304@gmail.com)
 
@@ -86,9 +86,7 @@
 
 ## 📊 Featured Projects
 
-### 🌙 [Zippto Night Owl Analytics](https://github.com/venkatesh-ravva/zippto-night-owl-analytics)
-
-🏆 **India AI Open — Round 2 | Data Analyst (Gen AI)**
+### 🌙 [Zippto Night Owl Analytics](https://github.com/Venkatesh-3304/zippto-night-owl-analytics)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
@@ -121,7 +119,7 @@ An end-to-end quick-commerce analytics project evaluating the financial viabilit
 
 **💡 Key Finding:** Bengaluru was closest to break-even, requiring only 10.10% additional order volume, while Hyderabad and Gurugram required over 100% growth.
 
-[![View Repository](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venkatesh-ravva/zippto-night-owl-analytics)
+[![View Repository](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatesh-3304/zippto-night-owl-analytics)
 
 ---
 
@@ -171,7 +169,7 @@ I'm always open to discussing data analytics, business intelligence, collaborati
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-venkatesh--ravva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/venkatesh-ravva)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-venkatesh--ravva-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venkatesh-ravva)
+[![GitHub](https://img.shields.io/badge/GitHub-Venkatesh--3304-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Venkatesh-3304)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r.venkatesh.3304@gmail.com)
 
